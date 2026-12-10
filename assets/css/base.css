@@ -1,0 +1,4 @@
+/* base reset (what the page needs before anything else) */
+[hidden]{display:none!important}
+body{margin:0}
+img{max-width:100%}
